@@ -1,0 +1,74 @@
+* {
+   box-sizing: border-box;
+   margin: 0;
+   padding: 0;
+}
+
+body {
+   font-family: Arial, sans-serif;
+   background: #f5f5f5;
+}
+
+h1 {
+   text-align: center;
+   margin: 40px 0;
+}
+
+/* контейнер карточек */
+.cards {
+   display: flex;
+   justify-content: center;
+   gap: 30px;
+   flex-wrap: wrap;
+}
+
+/* карточка */
+.card {
+   width: 300px;
+   height: 500px;
+   background-color: burlywood;
+   border-radius: 40px;
+   overflow: hidden;
+}
+
+/* фото — КАК В РАБОЧЕМ ПРИМЕРЕ */
+.photo {
+   position: relative;
+   height: 60%;
+   padding: 30px;            /* 🔥 КЛЮЧЕВО */
+}
+
+/* картинки */
+.photo img {
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   width: 75%;               /* 🔥 НЕ 100% */
+   border-radius: 20px;
+   transition: opacity 0.4s ease;
+}
+
+/* состояния */
+.img-main {
+   opacity: 1;
+}
+
+.img-hover {
+   opacity: 0;
+}
+
+/* hover */
+.photo:hover .img-main {
+   opacity: 0;
+}
+
+.photo:hover .img-hover {
+   opacity: 1;
+}
+
+/* подпись */
+.info {
+   text-align: center;
+   padding: 20px;
+}

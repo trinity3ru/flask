@@ -1,0 +1,47 @@
+.card {
+   width: 400px;
+   height: 650px;
+   background-color: burlywood;
+   border-radius: 60px;
+   overflow: hidden;
+}
+
+.photo {
+   position: relative;
+   height: 60%;
+   padding: 40px;
+}
+
+.photo img {
+   position: absolute;
+   left: 50%;
+   top: 50%;
+   transform: translate(-50%, -50%);
+   width: 70%;
+   border-radius: 20px;
+   transition: opacity 0.4s ease;
+}
+
+/* Первое фото видно */
+.img-main {
+   opacity: 1;
+}
+
+/* Второе фото скрыто */
+.img-hover {
+   opacity: 0;
+}
+
+/* 🔥 Псевдокласс hover */
+.photo:hover .img-main {
+   opacity: 0;
+}
+
+.photo:hover .img-hover {
+   opacity: 1;
+}
+
+.info {
+   padding: 40px;
+   text-align: center;
+}

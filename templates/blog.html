@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+
+{% block title %}{{caption}}{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-8">
+        <h1 class="display-4">Блог</h1>
+        <p class="lead">Мои мысли и идеи о low-code разработке</p>
+        
+        <!-- Статья 1 -->
+        <div class="card mb-4">
+            {% for article in articles %}
+            
+      
+               <div class="card-body">
+                   <h2 class="card-title">{{article.title}}</h2>
+                   <p class="card-text text-muted">{{article.date}}</p>
+                   <p class="card-text">{{article.text}}</p>
+                   <a href="{{article.link}}" class="btn btn-primary">Читать далее</a>
+               </div>
+                {% endfor %}
+        </div>
+        
+        
+        
+        <!-- Пагинация -->
+        <nav aria-label="Навигация по страницам">
+            <ul class="pagination">
+                <li class="page-item disabled">
+                    <a class="page-link" href="#" tabindex="-1">Предыдущая</a>
+                </li>
+                <li class="page-item active">
+                    <a class="page-link" href="#">1</a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="#">2</a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="#">3</a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="#">Следующая</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    
+    <div class="col-lg-4">
+        <!-- Поиск -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h3>Поиск по блогу</h3>
+            </div>
+            <div class="card-body">
+                <div class="input-group">
+                    <input type="text" class="form-control" placeholder="Введите ключевые слова...">
+                    <button class="btn btn-primary" type="button">Поиск</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Категории -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h3>Категории</h3>
+            </div>
+            <div class="card-body">
+                <div class="list-group">
+                    <a href="#" class="list-group-item list-group-item-action">OutSystems</a>
+                    <a href="#" class="list-group-item list-group-item-action">Mendix</a>
+                    <a href="#" class="list-group-item list-group-item-action">Power Platform</a>
+                    <a href="#" class="list-group-item list-group-item-action">Лучшие практики</a>
+                    <a href="#" class="list-group-item list-group-item-action">Кейсы</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Популярные теги -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h3>Популярные теги</h3>
+            </div>
+            <div class="card-body">
+                <span class="badge bg-secondary me-1 mb-1">Low-Code</span>
+                <span class="badge bg-secondary me-1 mb-1">OutSystems</span>
+                <span class="badge bg-secondary me-1 mb-1">Автоматизация</span>
+                <span class="badge bg-secondary me-1 mb-1">Digital Transformation</span>
+                <span class="badge bg-secondary me-1 mb-1">Mendix</span>
+                <span class="badge bg-secondary me-1 mb-1">Power Platform</span>
+                <span class="badge bg-secondary me-1 mb-1">Бизнес-процессы</span>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

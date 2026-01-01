@@ -1,0 +1,51 @@
+# Байт-скомпилированные файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Директории виртуальных сред
+.venv/
+venv/
+env/
+
+# Файлы логов
+*.log
+
+# Файлы баз данных (если используются)
+*.db
+*.sqlite
+
+# Временные файлы
+*.tmp
+*.temp
+
+# Файлы среды
+.env
+.env.local
+.env.*.local
+
+# Файлы IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Остальные файлы, которые могут быть сгенерированы автоматически
+.DS_Store
+Thumbs.db
+
+# Flask специфичные файлы
+instance/
+.webassets-cache
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
+
+# Pytest cache
+.pytest_cache/
+
+# Дополнительные файлы, специфичные для проекта
+all.log
